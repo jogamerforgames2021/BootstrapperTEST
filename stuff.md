@@ -2,8 +2,8 @@
 
 ## About the Project & Developer
 - **Project Name:** Among Us Launcher (**AUL**)
-- **Developer & Founder:** **Shadow Slime** (`<@798464378126467122>`)
-  - If an issue is critical and needs direct developer attention, ping Shadow Slime using `<@798464378126467122>` (renders as `@ShadowSlime` in Discord so users can click and DM if needed).
+- **Developer & Founder:** **Shadow Slime** (<@798464378126467122>)
+  - If an issue is critical and needs direct developer attention, ping Shadow Slime using <@798464378126467122> (renders as @ShadowSlime in Discord so users can click and DM if needed).
   - **Note on patience:** Shadow Slime works on this project alone and has a life outside of development—always remind users to be patient when waiting for updates or replies.
 - **Game Version Naming Format:** `V<number>.<patch><platform>`
   - Example: `v18.2I` = version 18, patch 2, **itch.io** build.
