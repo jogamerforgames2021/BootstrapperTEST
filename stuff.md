@@ -17,6 +17,8 @@
 - **News & Announcements:** `<#1166442814708650084>` — important updates, releases, and announcements from Shadow Slime.
 - **Safety & Trust Wall:** `<#1413093253229838406>` — community members vouch that the project is safe and virus-free. Shadow Slime is also a trusted uploader on **SteamRIP** and **AnkerGames**.
 
+
+When you mention shadow slime or a channel please do not wrap it around ` as it cancels the render.
 ---
 
 ## Launcher Version Status (`v1.3` vs. Upcoming `v1.4`)
